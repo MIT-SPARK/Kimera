@@ -26,7 +26,10 @@ Kimera comprises four **modules**:
     </a>
 </p>
 
-Click on the following links to install Kimera's modules and get started! It is very easy to install!
+Choose a ROS wrapper before following the VIO launch instructions:
+
+- **ROS 1:** [Kimera-VIO-ROS](https://github.com/MIT-SPARK/Kimera-VIO-ROS) includes the catkin setup and the EuRoC launch example.
+- **ROS 2:** The `kimera_vio_ros` package and its launch files are in the [draft port](https://github.com/MIT-SPARK/Kimera-VIO-ROS2/pull/5). The wrapper’s default branch only contains common, graph message and visualization packages. Check the [port status](https://github.com/MIT-SPARK/Kimera-VIO-ROS2/issues/6#issuecomment-620403629) and [build limitations](https://github.com/MIT-SPARK/Kimera-VIO-ROS2/issues/7) before choosing this path.
 
 ### [Kimera-VIO & Kimera-Mesher](https://github.com/MIT-SPARK/Kimera-VIO)
 
